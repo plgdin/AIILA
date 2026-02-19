@@ -1,0 +1,9 @@
+# Ignore the virtual environment
+Lib/
+Include/
+Scripts/
+pyvenv.cfg
+__pycache__/
+
+# Ignore local data
+memory.db
